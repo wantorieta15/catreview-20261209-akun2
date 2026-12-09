@@ -15,8 +15,11 @@ PARTS = [
 ]
 
 
+SEPARATOR = " "
+
+
 def build_entry():
-    return " ".join(PARTS)
+    return SEPARATOR.join(PARTS)
 
 
 def main():
